@@ -1,0 +1,4 @@
+apiVersion: sdlc/project/v1
+project:
+  name: greenfield-demo
+  base_branch: main
